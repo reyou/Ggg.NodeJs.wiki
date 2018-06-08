@@ -4,3 +4,10 @@ Asynchronous module definition (AMD) is a specification for the programming lang
 * Fewer page errors. AMD implementations allow developers to define dependencies that must load before a module is executed, so the module does not try to use outside code that is not available yet.
 
 Some examples: https://github.com/amdjs/amdjs-api/wiki/AMD
+
+AMD / RequireJS SimpleModule.js http://www.typescriptlang.org/docs/handbook/modules.html
+```
+define(["require", "exports", "./mod"], function (require, exports, mod_1) {
+    exports.t = mod_1.something + 1;
+});
+```
