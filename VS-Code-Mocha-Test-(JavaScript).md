@@ -1,3 +1,5 @@
+Below VS Code configuration will allow you to run current Mocha Test File with debugger attached.
+
 ```
  {
       "type": "node",
