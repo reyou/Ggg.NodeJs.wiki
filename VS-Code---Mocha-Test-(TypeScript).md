@@ -1,4 +1,4 @@
-Below VS Code configuration will enable you to run current Mocha Test File with debugger attached.
+Below VS Code configuration will allow you to run current Mocha Test File with debugger attached.
 
 ```
 {
