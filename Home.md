@@ -1,3 +1,18 @@
+### How to capture http messages from Request Node library with Fiddler - Stack Overflow
+* Url:	https://stackoverflow.com/questions/17383351/how-to-capture-http-messages-from-request-node-library-with-fiddler
+
+```
+request(
+{
+    method: "GET",
+    uri: "https://secure.somewebsite.com/",
+    proxy: "http://127.0.0.1:8888" // Note the fully-qualified path to Fiddler proxy. No "https" is required, even for https connections to outside.
+},
+function(err, response, body) {
+    console.log("done");
+});
+```
+
 ### javascript - Get local IP address in node.js - Stack Overflow
 * Url:	https://stackoverflow.com/questions/3653065/get-local-ip-address-in-node-js
 
