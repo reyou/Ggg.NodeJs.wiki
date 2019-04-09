@@ -1,3 +1,24 @@
+* Title:	node.js - how to specify local modules as npm package dependencies - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/15806241/how-to-specify-local-modules-as-npm-package-dependencies
+
+```
+This feature was implemented in the version 2.0.0 of npm. For example:
+
+{
+  "name": "baz",
+  "dependencies": {
+    "bar": "file:../foo/bar"
+  }
+}
+
+Any of the following paths are also valid:
+
+../foo/bar
+~/foo/bar
+./foo/bar
+/foo/bar
+```
+
 ```
 Usage: npm <command>
 
