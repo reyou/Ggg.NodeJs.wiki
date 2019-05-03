@@ -1,3 +1,12 @@
+### Reading a file with Node.js - blocking and non-blocking
+  * Url:	https://code-maven.com/reading-a-file-with-nodejs
+
+```
+let fs = require('fs'); 
+let contents = fs.readFileSync('/etc/secret1.txt', 'utf8');
+console.log(contents);
+```
+
 ### How to capture http messages from Request Node library with Fiddler - Stack Overflow
 * Url:	https://stackoverflow.com/questions/17383351/how-to-capture-http-messages-from-request-node-library-with-fiddler
 
