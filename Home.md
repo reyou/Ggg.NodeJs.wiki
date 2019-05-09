@@ -1,3 +1,11 @@
+### Print all environment variables
+
+```
+res.json({
+    env: process.env,
+});
+```
+
 ### Reading a file with Node.js - blocking and non-blocking
   * Url:	https://code-maven.com/reading-a-file-with-nodejs
 
