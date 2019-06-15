@@ -6,13 +6,18 @@ res.json({
 });
 ```
 
-### Reading a file with Node.js - blocking and non-blocking
+### Reading / Writing a file with Node.js 
   * Url:	https://code-maven.com/reading-a-file-with-nodejs
 
 ```
 let fs = require('fs'); 
 let contents = fs.readFileSync('/etc/secret1.txt', 'utf8');
 console.log(contents);
+```
+
+```
+let fs = require('fs'); 
+fs.writeFileSync('./output/output1.json', JSON.stringify(output));
 ```
 
 ### How to capture http messages from Request Node library with Fiddler - Stack Overflow
