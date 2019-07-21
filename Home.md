@@ -1,3 +1,13 @@
+### Module vs Run directly in node
+```
+if (require.main === module) {
+ // I am called directly via debugger (like F5)
+ // run test code here
+}
+else {
+ // I am referenced as module.
+}
+```
 ### Print all environment variables
 
 ```
