@@ -1,3 +1,14 @@
+### NPM’s config file, .npmrc
+* https://c2fo.io/node/npm/javascript/2016/06/03/protecting-your-product-with-npm-save-exact/
+
+NPM comes with a built-in, inheritance based configuration system. This system is broken up into four files.
+
+1. per-project config file - /path/to/my/project/.npmrc
+1. per-user config file - ~/.npmrc
+1. global config file - $PREFIX/etc/npmrc
+1. npm builtin config file - /path/to/npm/npmrc
+
+
 ### node.js - What's the difference between tilde(~) and caret(^) in package.json? - Stack Overflow
 Url:	https://stackoverflow.com/questions/22343224/whats-the-difference-between-tilde-and-caret-in-package-json
 
