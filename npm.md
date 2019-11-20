@@ -1,3 +1,9 @@
+### Update NPM itself
+```
+$ npm -v
+$ npm install -g npm
+```
+
 ### NPM’s config file, .npmrc
 * https://c2fo.io/node/npm/javascript/2016/06/03/protecting-your-product-with-npm-save-exact/
 
